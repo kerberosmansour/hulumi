@@ -53,9 +53,9 @@
   },
   "devDependencies": {
     "@aws-sdk/client-secrets-manager": "3.1149.0",
-    "@pulumi/aws": "7.50.0",
-    "@pulumi/kubernetes": "4.34.2",
-    "@pulumi/pulumi": "3.268.0",
+    "@pulumi/aws": "7.58.0",
+    "@pulumi/kubernetes": "4.35.2",
+    "@pulumi/pulumi": "3.280.0",
     "@types/node": "24.19.2",
     "typescript": "5.9.3",
     "vitest": "4.1.11"
